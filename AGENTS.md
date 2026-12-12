@@ -63,7 +63,7 @@ nano-benchmark is an ESM JavaScript package providing command-line utilities (`n
 - **`console-toolkit`** — styled terminal output, tables, charts, ANSI sequences.
 - **`emoji-regex`** + **`get-east-asian-width`** — let `console-toolkit` measure wide-glyph widths (emoji markers, CJK and fullwidth names) so table cells align.
 - **`tape-six`** — optional peer dependency: `nano-bench-view` and the driver bins serve the web app with its test server (`src/server/start.js`). Also a devDependency for testing.
-- **`playwright`**, **`puppeteer`** — optional peer dependencies of `nano-bench-playwright` and `nano-bench-puppeteer`, imported lazily; a missing one prints its install command. Also devDependencies: `tests/test-browser-drivers.js` runs each driver end to end under Node and skips when its browser isn't installed.
+- **`playwright`**, **`puppeteer`** — optional peer dependencies of `nano-bench-playwright` and `nano-bench-puppeteer`, imported lazily; a missing one prints its install command. Also devDependencies: `tests/test-browser-drivers.js` runs each driver end to end under Node and skips when its browser isn't installed. `allowScripts` in `package.json` approves `puppeteer`'s install script, which downloads the Chrome that test needs in CI.
 - **Dev only:** `tape-six` for testing; `prettier` for formatting; `typescript` + `@types/node` for the `js-check` step.
 
 ## Verification commands

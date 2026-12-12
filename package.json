@@ -88,15 +88,15 @@
     "llms-full.txt"
   ],
   "devDependencies": {
-    "@types/node": "^26.6.3",
-    "playwright": "^1.63.0",
-    "prettier": "^3.9.9",
-    "puppeteer": "^25.12.0",
+    "@types/node": "^26.6.12",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.2",
+    "puppeteer": "^26.1.0",
     "tape-six": "^1.18.1",
     "typescript": "^7.0.2"
   },
   "dependencies": {
-    "commander": "^15.0.0",
+    "commander": "^15.1.0",
     "console-toolkit": "^1.5.0",
     "emoji-regex": "^11.0.0",
     "get-east-asian-width": "^1.7.0"
@@ -104,7 +104,7 @@
   "peerDependencies": {
     "tape-six": "^1.16.2",
     "playwright": "^1.63.0",
-    "puppeteer": "^25.12.0"
+    "puppeteer": "^25.12.0 || ^26.0.0"
   },
   "peerDependenciesMeta": {
     "tape-six": {
@@ -121,5 +121,8 @@
     "tests": [
       "tests/test-*.*js"
     ]
+  },
+  "allowScripts": {
+    "puppeteer": true
   }
 }
